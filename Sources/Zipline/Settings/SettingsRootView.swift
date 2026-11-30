@@ -35,6 +35,10 @@ struct SettingsRootView: View {
                     NavigationLink(value: SettingsRoute.server) { Label("Server", systemImage: "server.rack") }
                         .tint(Theme.accent)
                     AboutView { path.append(.diagnostics) }
+                    Link(destination: AboutView.repository) {
+                        Label { Text("GitHub") } icon: { Image(systemName: "chevron.left.forwardslash.chevron.right").foregroundStyle(Theme.accent) }
+                    }
+                    .tint(.primary)
                 }
                 Section {
                     Button("Sign Out", role: .destructive) { showsSignOut = true }
