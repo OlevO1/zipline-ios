@@ -1,0 +1,121 @@
+{
+  "page" : [
+    {
+      "anonymous" : false,
+      "createdAt" : "2026-11-29T20:05:30.897Z",
+      "deletesAt" : "2026-11-29T23:05:30.857Z",
+      "discordComponentEmbed" : null,
+      "discordPreviewMode" : null,
+      "favorite" : false,
+      "folderId" : null,
+      "id" : "REDACTED-1",
+      "maxViews" : null,
+      "name" : "file-1.mp4",
+      "originalName" : null,
+      "password" : false,
+      "size" : 134753526,
+      "tags" : [
+
+      ],
+      "thumbnail" : null,
+      "type" : "video/mp4",
+      "updatedAt" : "2026-11-29T20:08:38.331Z",
+      "url" : "/i/file-1.mp4",
+      "views" : 5
+    },
+    {
+      "anonymous" : false,
+      "createdAt" : "2026-11-29T18:16:46.571Z",
+      "deletesAt" : null,
+      "discordComponentEmbed" : null,
+      "discordPreviewMode" : null,
+      "favorite" : false,
+      "folderId" : null,
+      "id" : "REDACTED-2",
+      "maxViews" : null,
+      "name" : "file-2.png",
+      "originalName" : null,
+      "password" : false,
+      "size" : 103174,
+      "tags" : [
+
+      ],
+      "thumbnail" : null,
+      "type" : "image/png",
+      "updatedAt" : "2026-11-29T18:16:48.669Z",
+      "url" : "/i/file-2.png",
+      "views" : 1
+    },
+    {
+      "anonymous" : false,
+      "createdAt" : "2026-11-29T10:08:21.291Z",
+      "deletesAt" : null,
+      "discordComponentEmbed" : null,
+      "discordPreviewMode" : null,
+      "favorite" : false,
+      "folderId" : null,
+      "id" : "REDACTED-3",
+      "maxViews" : null,
+      "name" : "file-3.png",
+      "originalName" : null,
+      "password" : false,
+      "size" : 2166160,
+      "tags" : [
+
+      ],
+      "thumbnail" : null,
+      "type" : "image/png",
+      "updatedAt" : "2026-11-29T10:08:21.976Z",
+      "url" : "/i/file-3.png",
+      "views" : 1
+    },
+    {
+      "anonymous" : false,
+      "createdAt" : "2026-11-29T10:00:41.106Z",
+      "deletesAt" : null,
+      "discordComponentEmbed" : null,
+      "discordPreviewMode" : null,
+      "favorite" : false,
+      "folderId" : null,
+      "id" : "REDACTED-4",
+      "maxViews" : null,
+      "name" : "file-4.png",
+      "originalName" : null,
+      "password" : false,
+      "size" : 80552,
+      "tags" : [
+
+      ],
+      "thumbnail" : null,
+      "type" : "image/png",
+      "updatedAt" : "2026-11-29T10:00:42.899Z",
+      "url" : "/i/file-4.png",
+      "views" : 1
+    },
+    {
+      "anonymous" : false,
+      "createdAt" : "2026-11-29T08:47:44.077Z",
+      "deletesAt" : null,
+      "discordComponentEmbed" : null,
+      "discordPreviewMode" : null,
+      "favorite" : false,
+      "folderId" : null,
+      "id" : "REDACTED-5",
+      "maxViews" : null,
+      "name" : "file-5.png",
+      "originalName" : null,
+      "password" : false,
+      "size" : 34670,
+      "tags" : [
+
+      ],
+      "thumbnail" : null,
+      "type" : "image/png",
+      "updatedAt" : "2026-11-29T08:47:44.770Z",
+      "url" : "/i/file-5.png",
+      "views" : 1
+    }
+  ],
+  "pages" : 1053,
+  "total" : 5261
+}

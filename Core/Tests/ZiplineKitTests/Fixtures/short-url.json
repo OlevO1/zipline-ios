@@ -1,0 +1,15 @@
+{
+  "code" : "REDACTED-39",
+  "createdAt" : "2026-11-29T20:11:31.480Z",
+  "destination" : "https://example.com/link-1",
+  "discordComponentEmbed" : null,
+  "discordPreviewMode" : "destination",
+  "enabled" : true,
+  "id" : "REDACTED-40",
+  "maxViews" : 5,
+  "updatedAt" : "2026-11-29T20:11:31.481Z",
+  "url" : "https://i.example.com/go/file-8",
+  "userId" : "REDACTED-8",
+  "vanity" : "link-1",
+  "views" : 0
+}

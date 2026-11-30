@@ -1,0 +1,41 @@
+{
+  "chunks" : {
+    "enabled" : true,
+    "max" : "95mb",
+    "size" : "25mb"
+  },
+  "domains" : [
+
+  ],
+  "features" : {
+    "oauthRegistration" : false,
+    "userRegistration" : false
+  },
+  "files" : {
+    "defaultFormat" : "random",
+    "extensionlessUrls" : false,
+    "maxExpiration" : null,
+    "maxFileSize" : "200000mb"
+  },
+  "firstSetup" : false,
+  "mfa" : {
+    "passkeys" : false
+  },
+  "oauth" : {
+    "bypassLocalLogin" : false,
+    "loginOnly" : false
+  },
+  "oauthEnabled" : {
+    "discord" : false,
+    "github" : false,
+    "google" : false,
+    "oidc" : false
+  },
+  "returnHttps" : true,
+  "website" : {
+    "loginBackground" : null,
+    "loginBackgroundBlur" : true,
+    "title" : "Zipline",
+    "tos" : true
+  }
+}

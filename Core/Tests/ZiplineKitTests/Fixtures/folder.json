@@ -1,0 +1,43 @@
+{
+  "_count" : {
+    "children" : 0,
+    "files" : 1
+  },
+  "allowUploads" : false,
+  "children" : [
+
+  ],
+  "createdAt" : "2025-11-19T11:45:01.238Z",
+  "files" : [
+    {
+      "anonymous" : false,
+      "createdAt" : "2025-11-19T11:29:41.058Z",
+      "deletesAt" : null,
+      "discordComponentEmbed" : null,
+      "discordPreviewMode" : null,
+      "favorite" : false,
+      "folderId" : "REDACTED-6",
+      "id" : "REDACTED-7",
+      "maxViews" : null,
+      "name" : "file-6.ipa",
+      "originalName" : null,
+      "password" : true,
+      "size" : 125793048,
+      "tags" : [
+
+      ],
+      "thumbnail" : null,
+      "type" : "",
+      "updatedAt" : "2025-11-19T11:45:01.238Z",
+      "url" : "/i/file-6.ipa",
+      "views" : 1
+    }
+  ],
+  "id" : "REDACTED-6",
+  "name" : "file-7",
+  "parent" : null,
+  "parentId" : null,
+  "public" : false,
+  "updatedAt" : "2025-11-19T11:45:01.238Z",
+  "userId" : "REDACTED-8"
+}

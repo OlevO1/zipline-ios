@@ -1,0 +1,21 @@
+{
+  "anonymous" : false,
+  "createdAt" : "2026-11-29T20:05:30.897Z",
+  "deletesAt" : "2026-11-29T23:05:30.857Z",
+  "discordComponentEmbed" : null,
+  "discordPreviewMode" : null,
+  "favorite" : false,
+  "folderId" : null,
+  "id" : "REDACTED-1",
+  "maxViews" : null,
+  "name" : "file-1.mp4",
+  "originalName" : null,
+  "size" : 134753526,
+  "tags" : [
+
+  ],
+  "thumbnail" : null,
+  "type" : "video/mp4",
+  "updatedAt" : "2026-11-29T20:08:38.331Z",
+  "views" : 5
+}

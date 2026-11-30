@@ -1,0 +1,11 @@
+version: 1
+bundleID: xyz.olevo.zipline
+product: Zipline
+infoPath: Info.plist
+iconPath: Resources/AppIcon.png        # rendered from Resources/AppIcon.icon (scripts/render-icon.mjs)
+# entitlementsPath: Zipline.entitlements      # only if the S2 result is K2 or K3
+# The share extension: Zipline.app/PlugIns/ZiplineShare.appex, named "Zipline" in the share sheet.
+extensions:
+  - product: ZiplineShare
+    bundleID: xyz.olevo.zipline.Share
+    infoPath: Share-Info.plist

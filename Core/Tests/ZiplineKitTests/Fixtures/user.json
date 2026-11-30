@@ -1,0 +1,291 @@
+{
+  "user" : {
+    "createdAt" : "2025-07-10T12:16:26.150Z",
+    "id" : "REDACTED-8",
+    "oauthProviders" : [
+
+    ],
+    "passkeys" : [
+      {
+        "createdAt" : "2025-11-04T12:20:45.300Z",
+        "id" : "REDACTED-42",
+        "lastUsed" : "2026-01-30T19:42:09.528Z",
+        "name" : "file-9",
+        "reg" : null,
+        "updatedAt" : "2026-01-30T19:42:09.530Z",
+        "userId" : "REDACTED-8"
+      }
+    ],
+    "quickLinks" : [
+
+    ],
+    "quota" : null,
+    "role" : "SUPERADMIN",
+    "sessions" : [
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-04-23T13:28:38.346Z",
+        "device" : "device",
+        "id" : "REDACTED-9",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-05-11T17:45:09.302Z",
+        "device" : "device",
+        "id" : "REDACTED-10",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-10T21:25:38.778Z",
+        "device" : "device",
+        "id" : "REDACTED-11",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-10T21:25:50.583Z",
+        "device" : "device",
+        "id" : "REDACTED-12",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-10T21:26:38.733Z",
+        "device" : "device",
+        "id" : "REDACTED-13",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "curl 8.14.1",
+        "createdAt" : "2026-07-10T21:28:50.295Z",
+        "device" : "device",
+        "id" : "REDACTED-14",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-10T21:29:04.687Z",
+        "device" : "device",
+        "id" : "REDACTED-15",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-10T21:29:19.175Z",
+        "device" : "device",
+        "id" : "REDACTED-16",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-10T21:30:20.104Z",
+        "device" : "device",
+        "id" : "REDACTED-17",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "curl 8.14.1",
+        "createdAt" : "2026-07-10T21:30:46.513Z",
+        "device" : "device",
+        "id" : "REDACTED-18",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "curl 8.14.1",
+        "createdAt" : "2026-07-10T21:31:37.828Z",
+        "device" : "device",
+        "id" : "REDACTED-19",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-10T21:32:31.863Z",
+        "device" : "device",
+        "id" : "REDACTED-20",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-11T09:39:03.111Z",
+        "device" : "device",
+        "id" : "REDACTED-21",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-13T23:29:36.843Z",
+        "device" : "device",
+        "id" : "REDACTED-22",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-07-23T16:19:03.277Z",
+        "device" : "device",
+        "id" : "REDACTED-23",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-08-04T20:01:23.840Z",
+        "device" : "device",
+        "id" : "REDACTED-24",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-08-09T02:00:32.745Z",
+        "device" : "device",
+        "id" : "REDACTED-25",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-09-09T11:52:22.343Z",
+        "device" : "device",
+        "id" : "REDACTED-26",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-10-06T12:12:08.828Z",
+        "device" : "device",
+        "id" : "REDACTED-27",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-10-08T11:34:31.996Z",
+        "device" : "device",
+        "id" : "REDACTED-28",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-10-27T19:30:16.440Z",
+        "device" : "device",
+        "id" : "REDACTED-29",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-11-06T18:23:12.352Z",
+        "device" : "device",
+        "id" : "REDACTED-30",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-11-06T18:23:36.467Z",
+        "device" : "device",
+        "id" : "REDACTED-31",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-11-06T18:31:47.385Z",
+        "device" : "device",
+        "id" : "REDACTED-32",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-11-13T13:05:10.739Z",
+        "device" : "device",
+        "id" : "REDACTED-33",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-11-28T22:37:14.822Z",
+        "device" : "device",
+        "id" : "REDACTED-34",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "unknown unknown",
+        "createdAt" : "2026-11-29T19:13:06.168Z",
+        "device" : "device",
+        "id" : "REDACTED-35",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "unknown unknown",
+        "createdAt" : "2026-11-29T19:14:14.233Z",
+        "device" : "device",
+        "id" : "REDACTED-36",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "unknown unknown",
+        "createdAt" : "2026-11-29T19:14:21.347Z",
+        "device" : "device",
+        "id" : "REDACTED-37",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline Web",
+        "createdAt" : "2026-11-29T20:04:53.478Z",
+        "device" : "device",
+        "id" : "REDACTED-38",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      },
+      {
+        "client" : "Zipline iOS",
+        "createdAt" : "2026-11-29T20:11:27.953Z",
+        "device" : "device",
+        "id" : "REDACTED-43",
+        "ua" : "Mozilla/5.0",
+        "userId" : "REDACTED-8"
+      }
+    ],
+    "totpEnabled" : false,
+    "updatedAt" : "2026-07-11T09:38:43.599Z",
+    "username" : "user",
+    "view" : {
+      "align" : "left",
+      "content" : null,
+      "embed" : null,
+      "embedColor" : null,
+      "embedDescription" : null,
+      "embedSiteName" : null,
+      "embedTitle" : null,
+      "enabled" : false,
+      "showFolder" : false,
+      "showMimetype" : false,
+      "showTags" : false
+    }
+  }
+}

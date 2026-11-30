@@ -1,0 +1,12 @@
+.build/
+xtool/
+*.ipa
+.swiftpm/
+Core/.build/
+.bsp/
+
+# Local only, not published: planning notes, spike results (signing team ID), machine-specific ship settings
+docs/terv/
+docs/spikes.md
+scripts/ship.local.env
+build/

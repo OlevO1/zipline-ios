@@ -1,0 +1,21 @@
+{
+  "cached" : true,
+  "data" : {
+    "isLatest" : false,
+    "isRelease" : true,
+    "isUpstream" : false,
+    "latest" : {
+      "tag" : "v4.8.4",
+      "url" : "https://i.example.com/diced/zipline/releases/file-10.4"
+    },
+    "version" : {
+      "sha" : "5fe2792f5be9f6e037eb8a580e710ca1e997dde8",
+      "tag" : "v4.8.2",
+      "url" : "https://i.example.com/diced/zipline/releases/file-11.2"
+    }
+  },
+  "details" : {
+    "sha" : "5fe2792",
+    "version" : "4.8.4"
+  }
+}

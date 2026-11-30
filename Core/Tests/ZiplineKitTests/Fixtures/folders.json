@@ -1,0 +1,17 @@
+[
+  {
+    "_count" : {
+      "children" : 0,
+      "files" : 1
+    },
+    "allowUploads" : false,
+    "createdAt" : "2025-11-19T11:45:01.238Z",
+    "id" : "REDACTED-6",
+    "name" : "file-7",
+    "parent" : null,
+    "parentId" : null,
+    "public" : false,
+    "updatedAt" : "2025-11-19T11:45:01.238Z",
+    "userId" : "REDACTED-8"
+  }
+]

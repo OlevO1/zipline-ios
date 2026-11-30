@@ -1,0 +1,13 @@
+{
+  "codeMap" : [
+
+  ],
+  "config" : {
+    "files" : {
+      "route" : "/i"
+    },
+    "urls" : {
+      "route" : "/go"
+    }
+  }
+}
